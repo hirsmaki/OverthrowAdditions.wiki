@@ -10,4 +10,6 @@ So for example: file=\overthrow_main\functions\cleanup
 changes to
 file=functions\cleanup
 
-Enable mission running in single player by editing or removing the line 65 in functions\player\fn_initPlayerLocal.sqf
+Enable mission running in single player by editing or removing the line 65 in <documents mission folder>\functions\player\fn_initPlayerLocal.sqf
+
+repack the overthrow_main folder to a pbo file
